@@ -1,0 +1,12 @@
+[project]
+name = "research-radar"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["boto3"] # provided by the Lambda runtime
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

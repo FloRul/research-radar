@@ -1,0 +1,15 @@
+{
+  "anthropic-engineering": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
+  "auth0": "http://feeds.feedburner.com/auth0",
+  "aws-architecture": "https://aws.amazon.com/blogs/architecture/feed/",
+  "aws-news": "https://aws.amazon.com/blogs/aws/feed/",
+  "deepmind": "https://deepmind.com/blog/feed/basic/",
+  "dropbox": "https://dropbox.tech/feed",
+  "google-cloud-ai": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+  "lyft": "https://eng.lyft.com/feed",
+  "meta": "https://code.facebook.com/posts/rss",
+  "netflix": "https://netflixtechblog.com/feed",
+  "slack": "https://slack.engineering/feed",
+  "stripe": "https://stripe.com/blog/feed.rss",
+  "zendesk": "https://medium.com/feed/zendesk-engineering"
+}

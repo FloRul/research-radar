@@ -1,0 +1,20 @@
+# Terraform (.terraform.lock.hcl is committed on purpose)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+crash.*.log
+
+# Python
+__pycache__/
+.venv/
+build/
+
+# Local data and secrets
+data/
+.env
+
+# Blind test in progress: holds the answer key
+docs/experiments/bridges-2026-12-27/
